@@ -14,8 +14,8 @@ const descriptions = {
 
 const money = '₹';
 const demoCredentials = {
- MSP:{username:'admin@thewify.demo',password:'TheWiFyMSP2026!'},
- CLIENT:{username:'manager@bluewave.demo',password:'BluewaveClient2026!'}
+ MSP:{username:'demoadmin',password:'demoadmin'},
+ CLIENT:{username:'democlient',password:'democlient'}
 };
 const portalColours = [
  {name:'Blue',value:'#2563eb'},
@@ -863,7 +863,7 @@ return;
  <div className="login-card">
 <form className="login-form" onSubmit={handleLogin}>
 <label className="login-field">Username
- <span className="login-input-wrap"><span className="login-input-icon" aria-hidden="true"><LoginGlyph type="mail"/></span><input type="email" autoComplete="username" value={loginUsername} onChange={event=>{setLoginUsername(event.target.value);setLoginError('');}} placeholder="name@company.com" required/></span>
+ <span className="login-input-wrap"><span className="login-input-icon" aria-hidden="true"><LoginGlyph type="mail"/></span><input type="text" autoComplete="username" value={loginUsername} onChange={event=>{setLoginUsername(event.target.value);setLoginError('');}} placeholder="Enter username" required/></span>
 </label>
  <label className="login-field"><span className="password-label"><span>Password</span><button type="button" className="forgot-password" onClick={()=>setLoginError('Password recovery is not available in demo mode.')}>Forgot password?</button></span>
  <span className="login-input-wrap"><span className="login-input-icon" aria-hidden="true"><LoginGlyph type="lock"/></span><input type={showPassword?'text':'password'} autoComplete="current-password" value={loginPassword} onChange={event=>{setLoginPassword(event.target.value);setLoginError('');}} placeholder="Enter your password" required/><button type="button" className="login-input-action" aria-label={showPassword?'Hide password':'Show password'} onClick={()=>setShowPassword(value=>!value)}><LoginGlyph type="eye"/></button></span>
