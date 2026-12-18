@@ -1,8 +1,0 @@
-# Runtime requirements
-Node.js >= 20
-npm >= 10
-
-# JavaScript dependencies
-react
-react-dom
-vite
