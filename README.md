@@ -27,8 +27,8 @@ The welcome screen provides separate local-only credentials for each demo profil
 - **Client profile** — Bluewave Hospitality (`CL-00124`)
 
 Demo credentials:
-- **MSP:** `admin@thewify.demo` / `TheWiFyMSP2026!`
-- **Client:** `manager@bluewave.demo` / `BluewaveClient2026!`
+- **MSP:** `demoadmin` / `demoadmin`
+- **Client:** `democlient` / `democlient`
 
 These are fictional demonstration profiles. The Client dataset represents the one client linked to the MSP demo workspace.
 

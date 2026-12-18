@@ -39,8 +39,8 @@ The login screen has two local demo profiles:
 
 | Profile | Username | Password |
 | --- | --- | --- |
-| MSP | `admin@thewify.demo` | `TheWiFyMSP2026!` |
-| Client | `manager@bluewave.demo` | `BluewaveClient2026!` |
+| MSP | `demoadmin` | `demoadmin` |
+| Client | `democlient` | `democlient` |
 
 These credentials are fictional and must not be used as production authentication.
 
