@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 
 import { baseData, mspProfile, clientProfile, moduleNav, clientNav } from './data';
 
@@ -1279,6 +1280,7 @@ addRecordWith(values);
 </div>
 </>}</div>
 </div>}
+ <Analytics />
  </div>;
 
  function addRecordWith(values){const k=modal.key;
